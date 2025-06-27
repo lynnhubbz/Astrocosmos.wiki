@@ -1,4 +1,4 @@
-Welcome to the Astrocosmos wiki!
+Welcome to the Astrocosmos lorebook!
 
 <h1 align="center"><strong>ASTROCOSMOS</strong></h1>
 
