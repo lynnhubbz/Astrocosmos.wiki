@@ -40,6 +40,10 @@ _quotes_
 
 > a guide to make your own things of this aspect
 
+## Templates
+
+
+
 - - -
 # FAQ
 
