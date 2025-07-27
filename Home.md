@@ -34,3 +34,6 @@
 </div>
 
 > WIP
+
+> [!IMPORTANT]
+> - since this wiki will have many pages, i will always repeat some important definition in every page and relink it to its main page. Doing this will make people dont have to switch pages every second they encountered unknown terms.
