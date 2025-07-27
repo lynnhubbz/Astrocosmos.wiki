@@ -1,18 +1,36 @@
-Welcome to the Astrocosmos lorebook!
+<p align="center"><em>"There is no star brighter than you ... ANGKASA!"</em></p>
 
-<h1 align="center"><strong>ASTROCOSMOS</strong></h1>
+---
 
-<p align="center"><em>"There is no star brighter than you"</em></p>
+<p align="center">
+	
+<img alt="Logo Title Colored v2" src="https://github.com/user-attachments/assets/65058b3e-d19d-41fd-969b-c47fb509e209" />
 
-Astrocosmos currently is a fun galactic-scale worldbuilding project about space fantasy, while still slightly based on science and convergences of lores from pop cultures. The idea came from a self-made minecraft modpack consist of [Create](https://modrinth.com/mod/create) and [Valkrien Skies](https://modrinth.com/mod/valkyrien-skies) mods with its main mod are [Cosmic Horizon](https://modrinth.com/mod/cosmic-horizons-cosmos) and [Starlance](https://modrinth.com/mod/starlance), these mods basically add (space)ships those need to be designed culturally for each planet/system. This repository acts as cloud save for my projects and provides files related to Astrocosmos with the intention of being helped with ideas and corrections from the contributors and collaborators. So, clearly, there is no other purpose, usage, or even benefit  of this project, unless for fun and learning Excels, VSCodes, and GitHub. That's the brief explanation to this idea! 
+</p>
 
-> More explanation in the WIP Wiki!
+<div align="center">
 
-# Features
+[![Static Badge](https://img.shields.io/badge/Roadmap-abc?style=flat&label=Worldbuilding%20Progress!&labelColor=blueviolet&color=chartreuse)](https://github.com/williamskyfurs/Astrocosmos/projects)
+[![Static Badge](https://img.shields.io/badge/Wiki-abc?style=flat&label=The%20Cosmic%20Archive!&labelColor=blueviolet&color=yellow)
+](https://github.com/williamskyfurs/Astrocosmos/wiki)
+![Static Badge](https://img.shields.io/badge/Angkasawan's%20Citadel-coming%20soon%20...-abc?logo=discord&logoColor=white&labelColor=blueviolet)
 
-- Military Units
-- Spaceships Classification
-- Ship Naming System
-- Non-Space Trasnportation (InDev)
-- Galaxy and Planets (InDev)
 
+###### Important Files:
+
+[![Static Badge](https://img.shields.io/badge/License-MIT_%2B_CC_BY--NC--SA-abc?labelColor=blue&color=grey)](LICENSE.md)
+[![Static Badge](https://img.shields.io/badge/Legal-Astrocosmos™-abc?labelColor=blue&color=grey)](LICENSE.md)
+[![Static Badge](https://img.shields.io/badge/Credits-List-abc?labelColor=orange&color=grey)](credits.md)
+[![Static Badge](https://img.shields.io/badge/Code_of_Conduct-as_rules-abc?labelColor=red&color=grey)](.github/CODE_OF_CONDUCT.md)
+[![Static Badge](https://img.shields.io/badge/Contributing-SOP-abc?labelColor=yellow&color=grey)](.github/CODE_OF_CONDUCT.md)
+[![Static Badge](https://img.shields.io/badge/Security-report-abc?labelColor=blue&color=grey)](.github/SECURITY.md)
+
+###### Latest Versions:
+
+![Static Badge](https://img.shields.io/badge/Astrocosmos%20(universe)-v.4.4.1-abc?labelColor=purple&color=chartreuse)
+![Static Badge](https://img.shields.io/badge/Astrocosmos%20Integrated-v0.2.0--alpha.1.1-abc?labelColor=lightblue&color=chartreuse)
+
+
+</div>
+
+> WIP
