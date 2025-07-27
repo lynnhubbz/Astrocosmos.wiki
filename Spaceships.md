@@ -1,8 +1,16 @@
 > WIP
 
+> [!NOTE]
+> *Sub-page of "Vehicles"*
+
 # Definition
 
+- - -
+
 # Main Classification
+
+<details>
+<summary>📜 Spaceships Classification </summary>
 
 ## Strikecrafts	
 
@@ -83,3 +91,5 @@
 ### Citadels
 
 ### Stations
+
+</details>
