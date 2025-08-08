@@ -1,7 +1,6 @@
-# Table of Contents
-
-> WIP!
-
-- [Home](https://github.com/williamskyfurs/Astrocosmos/wiki/Home)
-- Vehicles
-  - [Spaceships](https://github.com/williamskyfurs/Astrocosmos/wiki/Spaceships)
+> [!IMPORTANT]
+> THIS WIKI IS UNUSED
+> 
+> full docs can be accessed in the /assets/docs/wiki, but its still WIP!
+> 
+> Thanks for your patience!
