@@ -1,11 +1,18 @@
 <!-- wiki:generated -->
 
-# CONTRIBUTING WIP
+---
+VERSION: draft
+---
 
-## Definition
+# CONTRIBUTING
+
+## Definitions.
+
+This document used the definitions stated in [DEFINITIONS.md](legal-drafts--DEFINITIONS).
 
 
-## Section - Statements & Agreements (for contributing)
+
+## Statements & Agreements
 
 Because this is a collaborative worldbuilding project, you must understand and aware that:
 
@@ -16,14 +23,21 @@ Because this is a collaborative worldbuilding project, you must understand and a
    * c. To moderate against hate speech, harassment, or calls for violence
 
 2. By contributing to the Project:
-   * a. You allow others to see, use, adapt, and build upon your submitted Content.
-   * b. You agree to publish Your submitted Software Utility under [...] license
+   * a. You agree to publish Your submitted Content under CC BY-NC-SA 4.0
+   * b. You agree to publish Your submitted Software Utility under Apache License 2.0
    * c. You grant The Project a non-exclusive, perpetual, irrevocable, royalty-free, worldwide permission to integrate, adapt, and publish Your Contribution as part of the Project.
    * d. You retain author attribution for your specific contribution.
 
 3. Therefore, it is VERY RECOMMENDED that you clearly sign on or, even, in 
    your Depictive Works to prevent thefts
 
+
+
+## Contributing Cases
+
+%% for contributing on existing content
+
+%% for multi-author contributing
 
 ## Method of Contributions
 
@@ -32,7 +46,8 @@ Github Issue used for:
 - issue in contradiction of some the Contents
 - requesting Framework
 
-Discussion used for:
+Github Discussion used for:
 well, discussion, and comments on the wiki
 
-Pull Request for: submitting Entries or large Contents
+Github Pull Request for: 
+submitting Entries or large Contents
