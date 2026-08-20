@@ -2,7 +2,4 @@
 
 # Using Git in this project
 
-main = main development
-quartz-test = static site generator branch
-
-commit message following conventional commit for now
+Please refer to [git specification](guidelines--git_specification) for the base of this guide.
