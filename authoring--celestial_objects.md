@@ -1,8 +1,8 @@
 <!-- wiki:generated -->
 
----
+<!--
 title: "Making your Own: Celestial Objects"
----
+-->
 
 
 

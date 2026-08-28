@@ -1,8 +1,8 @@
 <!-- wiki:generated -->
 
----
-version: draft
----
+<!--
+version: "draft"
+-->
 
 WorldVer, Versioning for Worldbuilding
 ======================================
