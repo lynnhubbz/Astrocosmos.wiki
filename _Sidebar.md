@@ -1,3 +1,3 @@
 <!-- wiki:generated -->
 
-# Lorem Ipsum
+# Placebo Sidebar
