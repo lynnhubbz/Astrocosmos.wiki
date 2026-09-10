@@ -1,6 +1,5 @@
 <!-- wiki:generated -->
 
-
 # Astrocosmos Wiki for Authors 
 Welcome to the author-side wiki of Astrocosmos
 
@@ -20,8 +19,13 @@ You want to submit or contribute to the project? follow these steps
 And be sure to check out other document as well!
 
 ### Our Legal Documents
+LICENSEs CONTRIBUTINGs CODE_OF_CONDUCTs
 
-> WIP
+These legal documents are work in progress and does not represent the
+final license governing this project.
+
+Do not rely on these documents as a grant of rights or permissions.
+The authoritative terms are those stated in the root LICENSE file.
 
 ### About the World
 
@@ -30,5 +34,7 @@ And be sure to check out other document as well!
 ### Articles about Worldbuilding
 
 > WIP
+
+- [An article about worldbuilding directory structure](article--directory_structure)
 
 <!--sync-end-->
