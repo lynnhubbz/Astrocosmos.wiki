@@ -254,35 +254,36 @@ Worldbuilding
 - `Calendars & Timekeeping` are named into `chronometry`, a uncommon word but short enough
 - the current `history` are named into `chronology`
   - the proposed terms describe "*at any point of time*" rather than the current term which "*needs the  writer to be present in far future to write the whole history*"
-  - `Major Events` are turned into its tags
+  - `Major Events` are turned into its tags (`Major`/`Minor`)
   - the current `chronological` is named into `periods`
-  - `Thematic` are named into `Events`
+  - `Thematic` are named into `Events`, and the current `Conflicts & War` under `Politics` is ommited cuz redundancy 
   - The `timeline` are changed into a file/folder that sort/structurize this even chronologically
 
 - change "Divinity" to groups these below, because somehow deties and religion are related to divine things
   - Gods & Deities
   - Religions : the belief aspect of the current `religion and belief `
 
-- a proposed folder "institutions" that groups these below 
+- a proposed folder "institutions" at root that groups these below 
   - the collective-individual aspect of the current `religion and belief`   
   - all children of the `faction and organization`
   - polities (some aspect of the folder `politic`)
+    - With `Alliances & Agreements` as linked section of the polities' entry
+    - with this, the current `Politics` folder is ommited
 
 - a proposed folder "robot" under technology
   - that groups (the models, "class", "blueprint" of )cyborg and android
   - "notable" robot character are placed under proposed `characters`
 
-- a proposed folder "resource" that groups these below
+- a proposed folder "resource" at root that groups these below
   - Natural Resource
   - Geology
 
-> [!NOTE] i think there is somekind of term that groups 
->   - magic
->   - physics
->   - phenomena
->   - AND MAAYBE JUST MAYBE, 
->       - astronomy
-> "`natural_law` ?"
+- a proposed folder "natural_law" at root that groups
+  - magic and/or physics
+  - phenomena
+
+> [!NOTE] where does  
+>   - astronomy
 
 The proposed structure will be explained at the nexxt section
 
@@ -321,8 +322,12 @@ The current tagging created by the poster are:
 
 - i want tagging to be exhaustive but minimum: detailed and informative enough
 - inst some of the usage of category tags are redundant?
+- using frontmatter-ing
 
 ## The Proposed Structure, Re-Explained
+
+
+## Tagging and Frontmatter-ing
 
 ### Locations
 
