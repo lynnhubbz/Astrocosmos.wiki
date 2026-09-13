@@ -27,14 +27,35 @@ final license governing this project.
 Do not rely on these documents as a grant of rights or permissions.
 The authoritative terms are those stated in the root LICENSE file.
 
+- [Definitions](DEFINITIONS) which will be mentioned often in this documentation
+- [License](LICENSE)
+- [Contributing](CONTRIBUTING)
+- Rules or [Code of Conduct](CODE_OF_CONDUCT)
+- [Security](SECURITY)
+- [FAQ about our legal documents](faq--legal)
+
 ### About the World
 
 ### Guidelines
+
+**`authoring`** are the guide about "**what** you write".
+List of what you should fill in to your article/entry.
+
+- [Authoring Landing Page](authoring)
+
+`guidelines`, especially `content` are the guide about "**how** you write / submit"
+
+- [Guidelines Landing Page](guidelines)
+- [Content Guidelines](guidelines--content)
 
 ### Articles about Worldbuilding
 
 > WIP
 
 - [An article about worldbuilding directory structure](article--directory_structure)
+
+### Architecture Decision Record
+
+Documents how and why decision are made. [go here](architecture)
 
 <!--sync-end-->

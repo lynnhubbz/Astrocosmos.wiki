@@ -126,4 +126,4 @@ The Code of Conduct governs participation in the community.
 1. [DEFINITIONS](DEFINITIONS)
 2. [CONTRIBUTING](CONTRIBUTING)
 3. [CODE_OF_CONDUCT](CODE_OF_CONDUCT)
-4. [FAQ regarding legal documents](legal-faq)
+4. [FAQ regarding legal documents](faq--legal)
